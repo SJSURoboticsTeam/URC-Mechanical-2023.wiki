@@ -1,6 +1,6 @@
 Naming Convention:
 "_Name of Part_ - _Part Group Name_" for each part, NOT just Part 1, Part 2, etc.
-> Example: Lid - Motor Backpack, Case - Motor Backpack?
+>Example: Lid - Motor Backpack, Case - Motor Backpack?
 "_Name of Part Group_ - PS" for Part Studios
 "_Name of Rover Subsection_ - AS" for Assemblies
 Measurement Convention:
